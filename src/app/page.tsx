@@ -1,4 +1,4 @@
-import { ChevronRight, Package, Store, Users } from "lucide-react";
+import { ChevronRight, Package, Sparkles, Store, Users } from "lucide-react";
 import Link from "next/link";
 
 import { AppHeader } from "@/components/app-header";
@@ -22,6 +22,12 @@ const ENTRIES = [
     title: "Müşteri kataloğu (demo)",
     description: "Butiğin WhatsApp'tan açtığı link",
     icon: Package,
+  },
+  {
+    href: "/kesfet",
+    title: "Keşfet (demo)",
+    description: "Görselden ürün bulma, öne çıkan toptancılar, uyarılar",
+    icon: Sparkles,
   },
 ];
 

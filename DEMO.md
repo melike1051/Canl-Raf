@@ -59,6 +59,17 @@ Planın ilk taslağındaki "katalogdan kaybolur" ifadesini kullanmayın.
 
 **Gömülü katalog sorulursa:** sağ üstten "Örnek site (gömülü)". *"Mevcut bir siteye tek satır kodla eklenebiliyor."* Gerçek bir e-ticaret entegrasyonuymuş gibi sunmayın.
 
+## 4b. Yeni fikirler — `/kesfet` (isteğe bağlı, kapanışta ~1 dk)
+
+Ana sayfadaki **Keşfet (demo)** kartından ya da katalog başlığındaki **Yeni: görselden ürün bul (demo)** bağlantısından açılır. Her şey yerel state'tedir; sayfa yenilenince sıfırlanır, veritabanına hiçbir şey yazılmaz.
+
+1. **Görselden bul:** "Fotoğraf seç" (ya da örnek: **İnci küpe**) → **Benzerlerini bul**. Ücretsiz planda ilk sonuç açık, diğerleri kilitli + Pro tanıtımı; hak sayacı 3/3'ten düşer. Sonra **Pro görünümünü dene (demo)** anahtarını açın → bütün sonuçlar, benzerlik %, kod, fiyat, şube stoğu.
+2. **Toptancılar:** "Sponsorlu" etiketli kartları gösterin, bir karta yıldız verin. **Demo Bijuteri → Takip et** (iki tercih açık gelir).
+3. **Örnek uyarılar:** **Yeni ürün eklendi** ve **Stok azaldı** → üstte bildirim + listede kayıt. Bir tercihi kapatıp tekrar basın: "Bildirim gelmedi".
+4. **Sonraki aşama** kartları: çok işletmeli pazar yeri, teklif toplama — sadece yol haritası.
+
+**Doğru cümle:** *"Bu ekran fikirlerin tıklanabilir taslağı; görsel arama sonuçları örnek, ödeme ve gerçek bildirim yok."* Görsel aramayı gerçek yapay zekâ analizi gibi sunmayın.
+
 ## 5. Bir şey ters giderse
 
 | Belirti | Ne yapılır |

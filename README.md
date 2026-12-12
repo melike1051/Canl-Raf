@@ -94,6 +94,7 @@ Kodsuz dosyalara otomatik kod verilir: Drive'dan gelenlere `IMP-001`, yüklenenl
 | `/sahne` | Sunum (projektör) | `owner` çerezi |
 | `/embed/[slug]` | Toptancının web sitesi (iframe) | Yok |
 | `/ornek-site` | Gömme kodu örneği (kurgusal site) | Yok |
+| `/kesfet` | Sunum: yeni fikirlerin demo ekranı (örnek veri, hiçbir şey kaydedilmez) | Yok |
 
 ## Toptancı paneli (`/panel`, PIN: owner)
 
