@@ -5,6 +5,26 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
 
+import { PinPad } from "@/components/pin-pad";
+
+/** Giriş ekranı: toptancı için şifresiz demo girişi; çalışan ekranı için PIN açık gelir. useSearchParams → <Suspense> içinde. */
+export function LoginScreen() {
+  const staffOnly = useSearchParams().get("rol") === "staff";
+  return (
+    <>
+      {staffOnly ? null : <DemoOwnerLogin />}
+      <details open={staffOnly} className="rounded-2xl border bg-card p-4">
+        <summary className="cursor-pointer text-sm font-semibold text-muted-foreground">
+          PIN ile giriş (toptancı / çalışan)
+        </summary>
+        <div className="mt-4">
+          <PinPad />
+        </div>
+      </details>
+    </>
+  );
+}
+
 /** Toptancı demo girişi: şifre istemeden toptancı paneline girer. */
 export function DemoOwnerLogin() {
   const router = useRouter();
