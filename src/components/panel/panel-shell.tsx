@@ -1,6 +1,6 @@
 "use client";
 
-import { ClipboardList, Package, Share2, Store, Warehouse } from "lucide-react";
+import { ClipboardList, Eye, Monitor, Package, Share2, Store, Users, Warehouse } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef } from "react";
@@ -12,6 +12,7 @@ import { ShareTab } from "@/components/panel/share-tab";
 import { StockTab } from "@/components/panel/stock-tab";
 import { usePanelOverview } from "@/components/panel/use-panel-overview";
 import type { PanelSummary } from "@/lib/panel-types";
+import { DEMO_SLUG } from "@/lib/demo-data";
 import { useAppBadge } from "@/lib/use-app-badge";
 import { cn } from "@/lib/utils";
 
@@ -41,6 +42,7 @@ export function PanelShell() {
   return (
     <div className="flex flex-1 flex-col">
       <SummaryStrip summary={overview.data?.summary ?? null} />
+      <QuickLinks slug={overview.data?.wholesaler.slug ?? null} />
 
       <nav
         className="sticky top-[calc(3.5rem+env(safe-area-inset-top))] z-20 border-b bg-background/95 backdrop-blur"
@@ -112,6 +114,31 @@ function SummaryStrip({ summary }: { summary: PanelSummary | null }) {
             <span className="text-[11px] leading-tight text-muted-foreground sm:text-sm">{i.label}</span>
           </Link>
         ))}
+      </div>
+    </div>
+  );
+}
+
+function QuickLinks({ slug }: { slug: string | null }) {
+  const links = [
+    { href: `/katalog/${slug ?? DEMO_SLUG}`, label: "Müşteri kataloğu", icon: Eye },
+    { href: "/calisan", label: "Çalışan ekranı", icon: Users },
+    { href: "/sahne", label: "Sahne", icon: Monitor },
+  ];
+  return (
+    <div className="border-b bg-background">
+      <div className="mx-auto flex max-w-6xl gap-2 overflow-x-auto px-4 py-2 [scrollbar-width:none]">
+        {links.map(({ href, label, icon: Icon }) =>
+          href ? (
+            <Link
+              key={label}
+              href={href}
+              className="flex h-9 shrink-0 items-center gap-1.5 rounded-full border bg-card px-3 text-sm font-medium text-primary hover:border-primary/40"
+            >
+              <Icon className="size-4" /> {label}
+            </Link>
+          ) : null,
+        )}
       </div>
     </div>
   );

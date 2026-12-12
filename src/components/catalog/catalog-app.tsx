@@ -417,7 +417,7 @@ export function CatalogApp({
               Stok bilgisi mağazadan canlı güncellenir
             </p>
             <Link
-              href="/kesfet"
+              href="/isletme/gorsel"
               className="mt-2 inline-flex items-center gap-1 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold text-white"
             >
               <Sparkles className="size-3.5" aria-hidden /> Yeni: görselden ürün bul (demo)

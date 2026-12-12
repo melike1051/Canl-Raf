@@ -1,6 +1,6 @@
 "use client";
 
-import { Bell, ClipboardList, Compass, Heart, LogOut, ShoppingBag, UserRound } from "lucide-react";
+import { Bell, Camera, ClipboardList, Compass, Heart, LogOut, ShoppingBag, UserRound } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
@@ -10,6 +10,7 @@ import { cn } from "@/lib/utils";
 
 const NAV = [
   { href: "/isletme", label: "Keşfet", icon: Compass },
+  { href: "/isletme/gorsel", label: "Görsel", icon: Camera },
   { href: "/isletme/takip", label: "Takip", icon: Heart },
   { href: "/isletme/sepet", label: "Sepet", icon: ShoppingBag },
   { href: "/isletme/siparislerim", label: "Siparişler", icon: ClipboardList },
@@ -87,7 +88,7 @@ export function RetailerShell({ children }: { children: React.ReactNode }) {
           aria-label="İşletme menüsü"
           className="fixed inset-x-0 bottom-0 z-30 border-t bg-card/95 pb-[env(safe-area-inset-bottom)] backdrop-blur"
         >
-          <ul className="mx-auto grid max-w-3xl grid-cols-5">
+          <ul className="mx-auto grid max-w-3xl grid-cols-6">
             {NAV.map(({ href, label, icon: Icon }) => {
               const active = isActive(pathname, href);
               const badge = href === "/isletme/sepet" ? cartCount : href === "/isletme/bildirimler" ? unread : 0;

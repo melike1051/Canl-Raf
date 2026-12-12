@@ -225,13 +225,13 @@ export function RetailerExplore() {
       </section>
 
       <Link
-        href="/kesfet#gorsel-arama"
+        href="/isletme/gorsel"
         className="flex items-center gap-3 rounded-2xl border border-dashed bg-card/60 p-4"
       >
         <Camera className="size-7 shrink-0 text-primary/70" aria-hidden />
         <span className="min-w-0 flex-1 text-sm">
           <strong>Görselden ürün bul (Pro)</strong>
-          <span className="block text-muted-foreground">Sonraki aşama · demo ekranında deneyin</span>
+          <span className="block text-muted-foreground">Fotoğraf yükleyin, benzer ürünleri bulun</span>
         </span>
       </Link>
 

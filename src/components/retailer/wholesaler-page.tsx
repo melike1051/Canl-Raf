@@ -93,6 +93,14 @@ function WholesalerDetail({ id }: { id: string }) {
             <MessageCircle className="size-5" /> WhatsApp
           </a>
         </div>
+        {w.slug ? (
+          <Link
+            href={`/katalog/${w.slug}`}
+            className="flex h-11 items-center justify-center gap-1.5 rounded-xl bg-primary/10 text-sm font-semibold text-primary"
+          >
+            Müşteri kataloğunu aç →
+          </Link>
+        ) : null}
         {prefs ? <FollowPrefsPanel wholesalerId={w.id} prefs={prefs} /> : null}
         {myReviews.length ? (
           <p className="flex items-center gap-1.5 rounded-xl bg-muted/60 px-3 py-2 text-sm">

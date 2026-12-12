@@ -1,4 +1,4 @@
-import { ChevronRight, Package, ShoppingBag, Sparkles, Store, Users } from "lucide-react";
+import { ChevronRight, ShoppingBag, Store } from "lucide-react";
 import Link from "next/link";
 
 import { AppHeader } from "@/components/app-header";
@@ -6,34 +6,16 @@ import { InstallCard } from "@/components/install-card";
 
 const ENTRIES = [
   {
-    href: "/panel",
-    title: "Toptancı paneli",
-    description: "Talepler, siparişler, şube stokları",
-    icon: Store,
-  },
-  {
     href: "/isletme/giris",
     title: "Küçük işletme girişi",
-    description: "Butik ve mağazalar: toptancı keşfet, takip et, sipariş ver",
+    description: "Toptancı keşfet, görselden ürün bul, katalog gör, sipariş ver",
     icon: ShoppingBag,
   },
   {
-    href: "/calisan",
-    title: "Çalışan",
-    description: "Sipariş toplama ve stok güncelleme",
-    icon: Users,
-  },
-  {
-    href: "/katalog/demo-bijuteri",
-    title: "Müşteri kataloğu (demo)",
-    description: "Butiğin WhatsApp'tan açtığı link",
-    icon: Package,
-  },
-  {
-    href: "/kesfet",
-    title: "Keşfet (demo)",
-    description: "Görselden ürün bulma, öne çıkan toptancılar, uyarılar",
-    icon: Sparkles,
+    href: "/giris",
+    title: "Toptancı girişi",
+    description: "Talepler, siparişler, stok, katalog, çalışan ekranı",
+    icon: Store,
   },
 ];
 
