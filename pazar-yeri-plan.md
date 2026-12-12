@@ -194,3 +194,19 @@ Sipariş başına komisyon **ilk aşamada yok**: ödeme uygulama dışında oldu
 | Takip + tercih anahtarları, toast bildirimleri | P4 |
 | Görselden bul (sabit sonuçlar, demo Pro anahtarı) | P7 |
 | "Sonraki aşama" kartları (pazar yeri, teklif) | P3, P8 |
+
+## 13. Uygulanan: küçük işletme ekranları (demo modu)
+
+`/isletme` altında §3–§4'ün perakende tarafı tıklanabilir ve çalışır durumda:
+
+| Ekran | Durum |
+|---|---|
+| `/isletme/giris`, `/isletme/kayit`, `/isletme/profil` | Demo modu: şifresiz, profil tarayıcıda (`src/lib/retailer-store.ts`). Supabase Auth P1'de. Yanlış kapı için "Toptancı girişi" bağlantısı. |
+| Keşfet (`/isletme`) | Arama (toptancı, semt, ürün), kategori, semt, "son 24 saatte güncelledi", en düşük puan, 4 sıralama. Sponsorlu kurallar §6: en çok 2 kart, etiketli, organik sırayı değiştirmez, filtreye göre alakalı, 7 gün + puan eşiği (`src/lib/marketplace-demo.ts`). |
+| Toptancı sayfası | Bilgi, takip + tercihler, katalog, sepete ekleme. Demo Bijuteri Supabase açıksa canlı katalogdan okunur. |
+| Sepet | Çoklu toptancı; gönderince toptancı başına ayrı talep. Demo Bijuteri (canlı katalog) talebi gerçek `/api/orders`'a gider ve panele düşer; örnek toptancılar yerelde kalır. |
+| Siparişlerim | Durum çizgisi, WhatsApp, "aynısını tekrar sipariş et"; örnek toptancıda sunum için "sonraki aşama". |
+| Değerlendirme | Yalnızca teslim edilmiş siparişe, sipariş başına bir puan; ortalama 3 değerlendirmeden sonra. |
+| Bildirimler | Uygulama içi kutu + alt menüde sayaç; sunum kontrolleriyle yeni ürün / düşük stok (takip + sepetteki ürün) olayı. |
+
+Henüz yok: veritabanı tabloları (`retailers`, `follows`, `notifications`, `reviews`), canlı siparişin durum takibi (P2), web push.

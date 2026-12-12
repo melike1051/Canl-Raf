@@ -1,4 +1,4 @@
-import { ChevronRight, Package, Sparkles, Store, Users } from "lucide-react";
+import { ChevronRight, Package, ShoppingBag, Sparkles, Store, Users } from "lucide-react";
 import Link from "next/link";
 
 import { AppHeader } from "@/components/app-header";
@@ -10,6 +10,12 @@ const ENTRIES = [
     title: "Toptancı paneli",
     description: "Talepler, siparişler, şube stokları",
     icon: Store,
+  },
+  {
+    href: "/isletme/giris",
+    title: "Küçük işletme girişi",
+    description: "Butik ve mağazalar: toptancı keşfet, takip et, sipariş ver",
+    icon: ShoppingBag,
   },
   {
     href: "/calisan",

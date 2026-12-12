@@ -95,6 +95,10 @@ Kodsuz dosyalara otomatik kod verilir: Drive'dan gelenlere `IMP-001`, yüklenenl
 | `/embed/[slug]` | Toptancının web sitesi (iframe) | Yok |
 | `/ornek-site` | Gömme kodu örneği (kurgusal site) | Yok |
 | `/kesfet` | Sunum: yeni fikirlerin demo ekranı (örnek veri, hiçbir şey kaydedilmez) | Yok |
+| `/isletme/giris`, `/isletme/kayit` | Küçük işletme (perakende) girişi ve kaydı — demo modu, profil tarayıcıda | Yok |
+| `/isletme`, `/isletme/toptanci/[id]` | Toptancı keşfi (arama, filtre, sıralama, en çok 2 Sponsorlu) ve toptancı sayfası | Küçük işletme (demo) |
+| `/isletme/sepet`, `/isletme/siparislerim` | Çoklu toptancı sepeti (toptancı başına ayrı talep), sipariş durumu, teslim sonrası puan | Küçük işletme (demo) |
+| `/isletme/takip`, `/isletme/bildirimler` | Takip + bildirim tercihleri, uygulama içi bildirim kutusu | Küçük işletme (demo) |
 
 ## Toptancı paneli (`/panel`, PIN: owner)
 
